@@ -43,3 +43,32 @@ Logistic Regression performed better than the baseline.
 
 ## Conclusion
 This project helped me understand data exploration, data cleaning, visualization, train-test splitting, Logistic Regression and model evaluation.
+
+---
+
+## Task 2: Model Comparison and Hyperparameter Tuning
+
+### Models Compared
+- Logistic Regression
+- Decision Tree
+- Tuned Random Forest
+
+### Techniques Used
+- 5-Fold Cross-Validation
+- Grid Search Hyperparameter Tuning
+- Model Evaluation
+
+### Model Comparison Results
+
+| Model | Precision | Recall | F1-Score | ROC-AUC |
+|---|---:|---:|---:|---:|
+| Logistic Regression | 0.625 | 0.510 | 0.562 | 0.782 |
+| Decision Tree | 0.417 | 0.408 | 0.412 | 0.578 |
+| Tuned Random Forest | 0.647 | 0.449 | 0.530 | 0.741 |
+
+### Best Model
+Logistic Regression was selected because it achieved the highest F1-score, recall and ROC-AUC among the three models.
+
+### Business Recommendation
+The retention team can use Logistic Regression to identify customers who may leave their subscriptions and contact them with suitable retention offers.
+
